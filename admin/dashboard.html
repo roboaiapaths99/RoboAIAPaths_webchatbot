@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RoboAIAPaths Dashboard</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body onload="loadDashboard()">
+
+    <div class="sidebar">
+        <h2>Robo Admin</h2>
+        <a href="./dashboard.html">Dashboard</a>
+        <a href="./leads.html">Leads</a>
+        <a href="./chats.html">Chats</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+
+    <div class="main">
+        <h1>Dashboard</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Leads</h3>
+                <p id="totalLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Today Leads</h3>
+                <p id="todayLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Chats</h3>
+                <p id="totalChats">0</p>
+            </div>
+
+            <div class="card">
+                <h3>New Leads</h3>
+                <p id="newLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Contacted</h3>
+                <p id="contactedLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Demo Scheduled</h3>
+                <p id="demoScheduled">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Joined</h3>
+                <p id="joinedLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Conversion Rate</h3>
+                <p><span id="conversionRate">0</span>%</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>

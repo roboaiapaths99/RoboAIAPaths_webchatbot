@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RoboAIAPaths Chats</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body onload="loadChats()">
+
+    <div class="sidebar">
+        <h2>Robo Admin</h2>
+        <a href="./dashboard.html">Dashboard</a>
+        <a href="./leads.html">Leads</a>
+        <a href="./chats.html">Chats</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+
+    <div class="main">
+        <h1>Chat History</h1>
+
+        <div class="table-box">
+            <table>
+                <thead>
+                    <tr>
+                        <th>User Message</th>
+                        <th>Bot Reply</th>
+                        <th>Lead?</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="chatsTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
